@@ -1,0 +1,10 @@
+services:
+  migrate:
+    build:
+      context: .
+      args:
+        REF: main # Pin to a tag or commit for reproducibility
+    container_name: forgejo-migrator
+    volumes:
+      - ./.migrate.ini:/app/.migrate.ini:ro
+    tty: true

@@ -1,0 +1,10 @@
+[migrate]
+gitlab_url = https://gitlab.example.com
+gitlab_token = <YOUR_GITLAB_PERSONAL_ACCESS_TOKEN>
+gitlab_admin_user = <GITLAB_ADMIN_USER>
+gitlab_admin_pass = <GITLAB_ADMIN_PASS>
+
+forgejo_url = https://forgejo.example.com
+forgejo_token = <YOUR_FORGEJO_PERSONAL_ACCESS_TOKEN>
+forgejo_admin_user = <FORGEJO_ADMIN_USER>
+forgejo_admin_pass = <FORGEJO_ADMIN_PASS>

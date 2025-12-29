@@ -1,0 +1,6 @@
+services:
+  migrate:
+    dns:
+      - 192.168.1.2 # your local DNS resolver
+    dns_search:
+      - example.domain.com
